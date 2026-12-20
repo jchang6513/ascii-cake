@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>生日蛋糕</title>
+<meta name="description" content="點亮蠟燭，許個願，對著手機吹熄它。">
+<meta name="theme-color" content="#120b14">
+<meta property="og:title" content="送你一個生日蛋糕">
+<meta property="og:description" content="點亮蠟燭，許個願，對著手機吹熄它。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <canvas id="stage" role="img" aria-label="用文字符號畫成的雙層生日蛋糕，上面插著蠟燭"></canvas>
+  <nav>
+    <button id="mute" type="button" aria-pressed="true">音樂：開</button>
+    <button id="gift" type="button">做一個送人</button>
+  </nav>
+  <section id="panel">
+    <p id="msg" aria-live="polite"></p>
+    <pre id="meter" aria-hidden="true"></pre>
+    <div id="actions">
+      <button id="main" type="button" hidden></button>
+      <button id="alt" type="button" hidden></button>
+    </div>
+  </section>
+</main>
+<dialog id="share" aria-labelledby="share-title">
+  <h2 id="share-title">做一個蛋糕送人</h2>
+  <label>壽星的名字
+    <input id="f-name" type="text" maxlength="12" autocomplete="off" placeholder="可以不填">
+  </label>
+  <label>蠟燭 <output id="f-count">5</output> 根
+    <input id="f-candles" type="range" min="1" max="20" value="5">
+  </label>
+  <button id="f-share" type="button">分享連結</button>
+  <p id="copied" aria-live="polite"></p>
+  <div class="row">
+    <button id="f-preview" type="button">先看看</button>
+    <button id="f-close" type="button">關閉</button>
+  </div>
+</dialog>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
