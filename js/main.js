@@ -173,7 +173,7 @@ function step(dt) {
     // 還沒碰畫面時，火柴自己晃一晃當提示
     const k = scene.candles.reduce((a, b) => (b.col > a.col ? b : a));
     const s = reduced ? 0 : Math.sin(scene.time * 1.8);
-    scene.match = { c: k.col + 8 + s * 2, r: k.row - 5 - s * 1.5 };
+    scene.match = { c: k.col + 6 + s * 1.5, r: k.row - 2 - s };
   }
   // 校正前 0.4 秒略過：音樂還在淡出，麥克風也剛啟動
   if (state === 'calib') {
